@@ -1,0 +1,50 @@
+[
+  {
+    "pair_id": "carney-ranehill-pair1",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "Power posing causes significant changes in hormone levels (testosterone and cortisol) and increases risk tolerance, whereas a larger replication study found no such hormonal or behavioral effects.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A reports that brief high\u2011power poses elevate testosterone, lower cortisol, and boost risk\u2011taking, while Paper B, using a larger sample and blinded design, replicated the self\u2011reported power effect but found no hormonal or behavioral changes. The discrepancy indicates a failure to replicate the original physiological and risk\u2011taking findings, suggesting the effects may be smaller, context\u2011dependent, or artifacts of the initial study. This divergence highlights the need for further investigation into the robustness of power\u2011posing effects."
+  },
+  {
+    "pair_id": "carney-ranehill-pair1",
+    "strategy": "structured_comparison",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "Power posing increases testosterone, decreases cortisol, and raises risk tolerance",
+    "conflict_type": "replication_failure",
+    "explanation": "Carney et al. reported significant hormonal shifts and greater risk taking after a brief power pose, whereas the larger, blinded replication found no hormonal or behavioral effects, only a self\u2011reported feeling of power. The discrepancy is not due to different definitions or populations but to a failure to reproduce the original physiological and behavioral findings. The replication\u2019s higher statistical power and methodological rigor suggest the original effects may have been over\u2011estimated or context\u2011specific."
+  },
+  {
+    "pair_id": "peng-becker-pair2",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "AI tools increase developer productivity versus AI tools decrease developer productivity",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper\u202fA reports that using GitHub Copilot reduces task completion time by about 56\u202f% in a controlled experiment with novice developers, indicating a productivity boost. Paper\u202fB, however, finds that early\u20112025 AI tools such as Cursor\u202fPro and Claude slow experienced open\u2011source developers down by roughly 19\u202f% in a real\u2011world RCT. The two studies therefore present contradictory empirical results on the effect of AI assistance on coding speed."
+  },
+  {
+    "pair_id": "peng-becker-pair2",
+    "strategy": "structured_comparison",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "AI tools increase developer productivity (speed up completion time) versus AI tools slow down developers (increase completion time).",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper\u202fA reports a 55.8\u202f% reduction in task completion time using GitHub Copilot among a sample of 35 developers from India and Pakistan, while Paper\u202fB finds a 19\u202f% increase in completion time when experienced open\u2011source developers use early\u20112025 AI tools such as Claude and Cursor Pro. The two studies differ in participant experience, task type, AI system, and experimental context, which likely explains the opposing outcomes. Thus the conflict arises from methodological differences rather than a direct contradiction of the same experimental setup."
+  },
+  {
+    "pair_id": "tomasetti-wu-pair3",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "The relative contribution of intrinsic (bad luck) versus extrinsic factors to cancer risk across tissues",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper\u202fA argues that the majority of variation in cancer risk is due to random mutations during stem\u2011cell divisions, implying a dominant intrinsic, or \u2018bad\u2011luck\u2019, component. Paper\u202fB counters that intrinsic risk is modest (<10\u201330%) and that extrinsic environmental factors largely drive cancer incidence, challenging the interpretation of the stem\u2011cell division correlation. The two studies therefore present contradictory results regarding the primary source of cancer risk."
+  },
+  {
+    "pair_id": "tomasetti-wu-pair3",
+    "strategy": "structured_comparison",
+    "model": "openai/gpt-oss-20b",
+    "conflicting_claim": "The proportion of cancer risk variation attributable to intrinsic random mutations during stem cell divisions versus extrinsic environmental factors.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper\u202fA interprets the strong correlation between stem\u2011cell divisions and cancer risk as evidence that most variation is due to intrinsic \u2018bad luck\u2019. Paper\u202fB argues that the same correlation cannot separate intrinsic from extrinsic effects and, using a lower\u2011bound risk model, shows intrinsic contributions are modest (<10\u201330%) while extrinsic factors dominate. The disagreement stems from different analytical approaches and assumptions about how to estimate intrinsic risk, leading to contrasting conclusions about the relative importance of intrinsic versus extrinsic factors."
+  }
+]

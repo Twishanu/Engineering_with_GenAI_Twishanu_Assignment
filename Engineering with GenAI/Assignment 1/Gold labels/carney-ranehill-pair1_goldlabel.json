@@ -1,0 +1,21 @@
+{
+  "pair_id": "carney-ranehill-pair1",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, and Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://faculty.haas.berkeley.edu/dana_carney/power.poses.PS.2010.pdf"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, and Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://faculty.haas.berkeley.edu/dana_carney/ranehill.pdf"
+  },
+  "conflicting_claim": "High-power posing (compared with low-power posing) increases testosterone, decreases cortisol, and increases risk tolerance.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results (p. 1366, Figs. 3-4): In N = 42 participants, high-power poses increased testosterone and decreased cortisol relative to low-power poses (testosterone: F(1, 39) = 4.29, p < .05, r = .34; cortisol: F(1, 38) = 7.45, p < .02, r = .43), and 86.36% of high-power posers took the 50/50 gambling risk vs. 60% of low-power posers (chi-square(1, N = 42) = 3.86, p < .05, Phi = .30), alongside higher self-reported feelings of power (F(1, 41) = 9.53, p < .01, r = .44).",
+  "evidence_b": "Results (pp. 654-655, Fig. 1): In a conceptual replication with N = 200 and a condition-blind experimenter, high-power posing replicated higher self-reported feelings of power (t(193) = 2.399, p = .017, d = 0.344) but found no significant effects on gain-domain risk taking (t(198) = -1.245, p = .215, d = -0.176), testosterone change (t(196) = -1.405, p = .162, d = -0.200), cortisol change (t(196) = -1.101, p = .272, d = -0.157), loss-domain risk taking, or willingness to compete.",
+  "explanation": "Paper B (Ranehill et al., 2015) conducts a conceptual replication with a much larger sample (N = 200 vs. N = 42 in Paper A) and condition-blind administration, confirming the effect on self-reported feelings of power but finding no statistically significant effects on testosterone, cortisol, or behavioral risk tolerance."
+}

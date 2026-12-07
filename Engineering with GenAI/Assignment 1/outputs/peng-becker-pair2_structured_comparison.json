@@ -1,0 +1,8 @@
+{
+  "pair_id": "peng-becker-pair2",
+  "strategy": "structured_comparison",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "AI tools increase developer productivity (speed up completion time) versus AI tools slow down developers (increase completion time).",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper\u202fA reports a 55.8\u202f% reduction in task completion time using GitHub Copilot among a sample of 35 developers from India and Pakistan, while Paper\u202fB finds a 19\u202f% increase in completion time when experienced open\u2011source developers use early\u20112025 AI tools such as Claude and Cursor Pro. The two studies differ in participant experience, task type, AI system, and experimental context, which likely explains the opposing outcomes. Thus the conflict arises from methodological differences rather than a direct contradiction of the same experimental setup."
+}

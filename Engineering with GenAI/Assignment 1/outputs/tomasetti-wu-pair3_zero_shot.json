@@ -1,0 +1,8 @@
+{
+  "pair_id": "tomasetti-wu-pair3",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "The relative contribution of intrinsic (bad luck) versus extrinsic factors to cancer risk across tissues",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper\u202fA argues that the majority of variation in cancer risk is due to random mutations during stem\u2011cell divisions, implying a dominant intrinsic, or \u2018bad\u2011luck\u2019, component. Paper\u202fB counters that intrinsic risk is modest (<10\u201330%) and that extrinsic environmental factors largely drive cancer incidence, challenging the interpretation of the stem\u2011cell division correlation. The two studies therefore present contradictory results regarding the primary source of cancer risk."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "tomasetti-wu-pair3",
+  "domain": "medical science",
+  "paper_a": {
+    "title": "Variation in cancer risk among tissues can be explained by the number of stem cell divisions",
+    "authors": "Cristian Tomasetti and Bert Vogelstein",
+    "year": 2015,
+    "doi_or_url": "https://www.ecmstudy.com/uploads/3/1/8/8/31885023/cancer-bad_luck.pdf"
+  },
+  "paper_b": {
+    "title": "Substantial contribution of extrinsic risk factors to cancer development",
+    "authors": "Song Wu, Scott Powers, Wei Zhu, and Yusuf A Hannun",
+    "year": 2016,
+    "doi_or_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4836858/pdf/nihms733229.pdf"
+  },
+  "conflicting_claim": "Variation in lifetime cancer risk across human tissues is primarily driven by random mutations during normal stem cell divisions ('bad luck') rather than extrinsic or environmental factors.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract & Results (pp. 78-80, Figs. 1-2): Across 31 tissue types, lifetime cancer risk strongly correlates with total stem cell divisions (Spearman rho = 0.81, p < 3.5e-8; Pearson r = 0.804, explaining ~65% of risk variation across tissues), leading the authors to conclude that most variation among tissues is due to random replication errors ('bad luck') in normal stem cells.",
+  "evidence_b": "Summary & Results (pp. 1-7, Figs. 2-4, Extended Data Tables 1-4): Showing that stem-cell division correlation cannot separate intrinsic from extrinsic risk (e.g., quadrupling risk via a mutagen keeps correlation at 0.81), lower-bound/excess-risk regression, total cell turnover analyses, mutational signatures, and theoretical intrinsic risk modeling (k >= 3 hits) indicate intrinsic factors contribute modestly (<10-30%) while extrinsic factors contribute substantially (>70-90%) in most common cancers.",
+  "explanation": "While both studies observe a strong correlation (~0.81) between tissue cell/stem-cell divisions and cancer risk, Paper A interprets this correlation as evidence that stochastic stem-cell division errors explain most cancer risk variation across tissues, whereas Paper B argues that correlation alone cannot separate intrinsic and extrinsic risk and uses excess-risk boundaries, mutational signatures, and multi-hit modeling to conclude that extrinsic factors drive the majority of cancer risk."
+}

@@ -1,0 +1,8 @@
+{
+  "pair_id": "carney-ranehill-pair1",
+  "strategy": "structured_comparison",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Power posing increases testosterone, decreases cortisol, and raises risk tolerance",
+  "conflict_type": "replication_failure",
+  "explanation": "Carney et al. reported significant hormonal shifts and greater risk taking after a brief power pose, whereas the larger, blinded replication found no hormonal or behavioral effects, only a self\u2011reported feeling of power. The discrepancy is not due to different definitions or populations but to a failure to reproduce the original physiological and behavioral findings. The replication\u2019s higher statistical power and methodological rigor suggest the original effects may have been over\u2011estimated or context\u2011specific."
+}

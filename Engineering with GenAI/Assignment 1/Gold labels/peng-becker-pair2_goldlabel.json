@@ -1,0 +1,21 @@
+{
+  "pair_id": "peng-becker-pair2",
+  "domain": "software engineering",
+  "paper_a": {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+    "authors": "Sida Peng, Eirini Kalliamvakou, Peter Cihon, and Mert Demirer",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/pdf/2302.06590"
+  },
+  "paper_b": {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "authors": "Joel Becker, Nate Rush, Beth Barnes, and David Rein",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/pdf/2507.09089"
+  },
+  "conflicting_claim": "AI coding assistants speed up software developers on programming tasks.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract & Results (pp. 1, 5): In a controlled experiment with 95 Upwork freelancers (35 completed per group) implementing an HTTP server in JavaScript, the GitHub Copilot treatment group completed the task 55.8% faster on average than the control group (71.17 min vs. 160.89 min; p = 0.0017; 95% CI: [21%, 89%]).",
+  "evidence_b": "Abstract & Section 3 (pp. 1, 8-9, Fig. 1): In a randomized controlled trial with 16 experienced open-source developers completing 246 real issues in mature repositories using early-2025 AI tools (primarily Cursor Pro with Claude 3.5/3.7 Sonnet), allowing AI increased completion time by 19% on average (slowdown), contradicting developer forecasts (-24% time) and ML/economics expert forecasts (-38% and -39% time).",
+  "explanation": "Paper A finds a 55.8% completion-time speedup with GitHub Copilot on a standardized synthetic JavaScript HTTP server task, whereas Paper B finds a 19% completion-time slowdown when experienced maintainers use early-2025 AI tools on real issues in large, mature open-source codebases."
+}

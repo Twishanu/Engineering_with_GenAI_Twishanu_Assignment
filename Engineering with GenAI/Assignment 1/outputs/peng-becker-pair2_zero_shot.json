@@ -1,0 +1,8 @@
+{
+  "pair_id": "peng-becker-pair2",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "AI tools increase developer productivity versus AI tools decrease developer productivity",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper\u202fA reports that using GitHub Copilot reduces task completion time by about 56\u202f% in a controlled experiment with novice developers, indicating a productivity boost. Paper\u202fB, however, finds that early\u20112025 AI tools such as Cursor\u202fPro and Claude slow experienced open\u2011source developers down by roughly 19\u202f% in a real\u2011world RCT. The two studies therefore present contradictory empirical results on the effect of AI assistance on coding speed."
+}

@@ -1,0 +1,8 @@
+{
+  "pair_id": "carney-ranehill-pair1",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "conflicting_claim": "Power posing causes significant changes in hormone levels (testosterone and cortisol) and increases risk tolerance, whereas a larger replication study found no such hormonal or behavioral effects.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports that brief high\u2011power poses elevate testosterone, lower cortisol, and boost risk\u2011taking, while Paper B, using a larger sample and blinded design, replicated the self\u2011reported power effect but found no hormonal or behavioral changes. The discrepancy indicates a failure to replicate the original physiological and risk\u2011taking findings, suggesting the effects may be smaller, context\u2011dependent, or artifacts of the initial study. This divergence highlights the need for further investigation into the robustness of power\u2011posing effects."
+}
